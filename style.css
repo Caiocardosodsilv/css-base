@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000;
+  font-family: Arial, sans-serif;
+}
+
+.efeito {
+  padding: 20px 40px;
+  font-size: 24px;
+  color: white;
+  background: #111;
+  border: 3px solid #00ffff;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  /* Efeito 1: Neon */
+  box-shadow:
+    0 0 10px #00ffff,
+    0 0 20px #00ffff,
+    0 0 40px #00ffff;
+
+  /* Efeito 3: Borda RGB */
+  animation: rgbBorder 3s linear infinite;
+}
+
+.efeito:hover {
+  /* Efeito 2: Zoom */
+  transform: scale(1.1);
+
+  box-shadow:
+    0 0 20px #00ffff,
+    0 0 40px #00ffff,
+    0 0 80px #00ffff;
+}
+
+@keyframes rgbBorder {
+  0% {
+    border-color: #ff0000;
+  }
+  25% {
+    border-color: #ffff00;
+  }
+  50% {
+    border-color: #00ff00;
+  }
+  75% {
+    border-color: #00ffff;
+  }
+  100% {
+    border-color: #ff00ff;
+  }
+}
